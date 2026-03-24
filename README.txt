@@ -36,3 +36,5 @@ Run:
 Notes:
 - Do not commit large binaries (Access DB, Excel files). Add them to `.gitignore`.
 - To push to GitHub using HTTPS, use a Personal Access Token (PAT) when prompted or authenticate via `gh auth login`.
+
+## If you encounter issues with this repository, please download the .zip file. It contains the project folder with all necessary Excel and Access files. ##
