@@ -1,0 +1,15 @@
+# Visual Studio / .NET
+bin/
+obj/
+.vs/
+
+# Access DB and Excel inputs
+*.accdb
+*.xlsx
+
+# User files
+*.user
+*.suo
+
+# Others
+*.log

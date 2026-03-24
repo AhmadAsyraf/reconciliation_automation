@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>openpyxl</Author>
+  <LastAuthor>Ahmad Asyraf</LastAuthor>
+  <Created>2026-03-23T09:27:30Z</Created>
+  <LastSaved>2026-03-23T09:31:47Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12456</WindowHeight>
+  <WindowWidth>23256</WindowWidth>
+  <WindowTopX>22932</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="BankStatement">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="6" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultRowHeight="14.4">
+   <Column ss:Index="3" ss:AutoFitWidth="0" ss:Width="78"/>
+   <Row>
+    <Cell><Data ss:Type="String">TransactionDate</Data></Cell>
+    <Cell><Data ss:Type="String">Reference</Data></Cell>
+    <Cell><Data ss:Type="String">Counterparty</Data></Cell>
+    <Cell><Data ss:Type="String">Amount</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">2026-03-01</Data></Cell>
+    <Cell><Data ss:Type="String">INV1001</Data></Cell>
+    <Cell><Data ss:Type="String">ABC Sdn Bhd</Data></Cell>
+    <Cell><Data ss:Type="Number">1200</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">2026-03-02</Data></Cell>
+    <Cell><Data ss:Type="String">INV1002</Data></Cell>
+    <Cell><Data ss:Type="String">XYZ Sdn Bhd</Data></Cell>
+    <Cell><Data ss:Type="Number">950</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">2026-03-03</Data></Cell>
+    <Cell><Data ss:Type="String">INV1003</Data></Cell>
+    <Cell><Data ss:Type="String">Alpha Tech</Data></Cell>
+    <Cell><Data ss:Type="Number">780</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">2026-03-04</Data></Cell>
+    <Cell><Data ss:Type="String">INV1004</Data></Cell>
+    <Cell><Data ss:Type="String">Beta Solutions</Data></Cell>
+    <Cell><Data ss:Type="Number">1500</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">2026-03-05</Data></Cell>
+    <Cell><Data ss:Type="String">INV1005</Data></Cell>
+    <Cell><Data ss:Type="String">Gamma Trading</Data></Cell>
+    <Cell><Data ss:Type="Number">500</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <Selected/>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
